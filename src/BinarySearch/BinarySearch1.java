@@ -9,7 +9,7 @@ public class BinarySearch1 {
         int start = 0;
         int end = n-1;
         while(start <= end){
-            int mid = (start+end)/2;
+            int mid = (start+end)/2;//int mid = (start + end) / 2;
             if(arr[mid] == target){
                 System.out.println("Element found at index: " +mid);
                 return;
