@@ -2,7 +2,7 @@ package Strings;
 
 public class consonentVowels {
     public static void main(String args[]){
-        System.out.println("Finding vowels and consonents: ");
+        System.out.println("Finding vowels and consonents ");
         String str = "Java Programming";
         int vowels = 0;
         int consonents = 0;

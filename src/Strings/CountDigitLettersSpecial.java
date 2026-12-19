@@ -3,7 +3,7 @@ package Strings;
 public class CountDigitLettersSpecial {
     public static void main(String args[]){
         System.out.println("Count Letters, Digits and Special Characters");
-        String str = "java@234#programming! ";
+        String str = "Hello@2026!";
         int letters =0;
         int special =0;
         int spaces =0;
