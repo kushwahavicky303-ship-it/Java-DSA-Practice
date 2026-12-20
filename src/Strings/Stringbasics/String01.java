@@ -10,7 +10,7 @@ public class String01 {
         char[] arr ={'a','b','c','d','e','f'};
         System.out.println(arr);
         String s = "hello world i am a java developer";
-        System.out.println(s);
+        System.out.println(s.length());
 
         //Taking Input
         Scanner sc = new Scanner(System.in);
